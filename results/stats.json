@@ -1,0 +1,61 @@
+{
+  "A": {
+    "total": 154,
+    "wins": 102,
+    "misses": 48,
+    "hit_rate": 66.2,
+    "avg_win": 13.27,
+    "avg_loss": -13.12,
+    "exp_value": 4.36
+  },
+  "B": {
+    "total": 798,
+    "wins": 496,
+    "misses": 287,
+    "hit_rate": 62.2,
+    "avg_win": 11.85,
+    "avg_loss": -11.7,
+    "exp_value": 2.94
+  },
+  "C": {
+    "total": 1507,
+    "wins": 1032,
+    "misses": 433,
+    "hit_rate": 68.5,
+    "avg_win": 10.14,
+    "avg_loss": -10.98,
+    "exp_value": 3.48
+  },
+  "B+": {
+    "total": 623,
+    "wins": 365,
+    "misses": 245,
+    "hit_rate": 58.6,
+    "avg_win": 12.27,
+    "avg_loss": -11.81,
+    "exp_value": 2.29
+  },
+  "B-": {
+    "total": 175,
+    "wins": 131,
+    "misses": 42,
+    "hit_rate": 74.9,
+    "avg_win": 10.7,
+    "avg_loss": -11.06,
+    "exp_value": 5.22
+  },
+  "_flags": {
+    "extended_acc": {
+      "total": 34,
+      "hit_rate": 50.0
+    },
+    "spike_c": {
+      "total": 339,
+      "hit_rate": 51.3
+    },
+    "low_vol": {
+      "total": 343,
+      "hit_rate": 65.0
+    }
+  }
+}
